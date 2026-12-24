@@ -15,6 +15,6 @@ WORKDIR /app
 RUN useradd -m appuser
 COPY --from=builder /app/.venv /app/.venv
 COPY src/ /app/src/
-RUN mkdir -p /app/artifacts /app/data && chown -R appuser:appuser /app/artifacts /app/data
+RUN mkdir -p /app/artifacts /app/data && chown appuser:appuser /app /app/artifacts /app/data
 USER appuser
 CMD ["python", "src/train.py"]
