@@ -23,4 +23,4 @@ jobs:
       - name: Train
         run: .venv\Scripts\python -m src.train
       - name: Model tests
-        run: .venv\Scripts\python -m pytest tests/test_model.py tests/test_api.py -v
+        run: .venv\Scripts\python -m pytest tests/test_model.py tests/test_api.py tests/test_k8s_manifests.py -v
