@@ -1,5 +1,11 @@
 .venv/
 __pycache__/
-*.ipynb
+*.pyc
+.pytest_cache/
+data/*.csv
+artifacts/*.pkl
 mlruns/
 mlruns.db
+mlruns_store/
+*.ipynb
+actions-runner/
