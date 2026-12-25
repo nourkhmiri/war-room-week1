@@ -1,5 +1,10 @@
-.venv
-.git
-artifacts
-data
-__pycache__
+.git/
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+artifacts/
+mlruns/
+mlruns.db
+mlruns_store/
+actions-runner/
