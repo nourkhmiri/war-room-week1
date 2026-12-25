@@ -19,7 +19,7 @@ def train_and_save_model():
     X_train, X_test, y_train, y_test = load_and_split_data()
     mlflow.set_tracking_uri(os.getenv("MLFLOW_TRACKING_URI", DEFAULT_TRACKING_URI))
     mlflow.set_experiment(EXPERIMENT_NAME)
-    params = {"n_estimators": 100, "max_depth": 3, "learning_rate": 0.1}
+    params = {"n_estimators": 1, "max_depth": 3, "learning_rate": 0.1}
 
     with mlflow.start_run():
         mlflow.log_params(params)
